@@ -1,0 +1,1 @@
+<title>UAS PromNet | {{$slot}} </title>

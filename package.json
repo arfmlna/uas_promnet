@@ -1,0 +1,37 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.4.20",
+        "axios": "^1.6.4",
+        "laravel-vite-plugin": "^1.0.0",
+        "postcss": "^8.4.49",
+        "tailwindcss": "^3.4.17",
+        "vite": "^5.0.0"
+    },
+    "dependencies": {
+        "@fortawesome/fontawesome-free": "^6.7.2",
+        "@googlemaps/google-maps-services-js": "^3.4.0",
+        "@googlemaps/js-api-loader": "^1.16.8",
+        "@tiptap/core": "^2.11.2",
+        "@tiptap/extension-color": "^2.11.2",
+        "@tiptap/extension-font-family": "^2.11.2",
+        "@tiptap/extension-highlight": "^2.11.2",
+        "@tiptap/extension-image": "^2.11.2",
+        "@tiptap/extension-link": "^2.11.2",
+        "@tiptap/extension-text-align": "^2.11.2",
+        "@tiptap/extension-underline": "^2.11.2",
+        "@tiptap/extension-youtube": "^2.11.2",
+        "@tiptap/pm": "^2.11.2",
+        "@tiptap/starter-kit": "^2.11.2",
+        "flowbite": "^2.5.2",
+        "flowbite-typography": "^1.0.5",
+        "jquery": "^3.7.1",
+        "pspdfkit": "^2024.8.1",
+        "simple-datatables": "^9.2.1"
+    }
+}
